@@ -1,6 +1,6 @@
 # Website Move Skill for Claude
 
-A free Claude skill that moves a small business website from WordPress.com to Cloudflare's free hosting. Built by [Deuteronix](https://deuteronix.com).
+A free Claude skill that moves a small business website from WordPress.com to Cloudflare's free hosting.
 
 Claude prepares the files and checks each stage. You stay in control of your accounts and approve a preview before anything on your live site changes.
 
